@@ -2,7 +2,7 @@
 
 Simple text generation model built using Hugging Face.
 
-## 🚀 Live Demo
+## Live Demo
 https://huggingface.co/spaces/ajeet04/text-generation-demo
 
 ## 🤗 Hugging Face Model
