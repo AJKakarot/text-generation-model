@@ -1,18 +1,14 @@
 # Text Generation Model
 
-This is a simple text generation model built using Hugging Face Transformers.
+Simple text generation model built using Hugging Face.
 
-🔗 [View on Hugging Face](https://huggingface.co/ajeet04/text-generation-model)
+## 🚀 Live Demo
+https://huggingface.co/spaces/ajeet04/text-generation-demo
 
-## Usage
+## 🤗 Hugging Face Model
+https://huggingface.co/ajeet04/text-generation-model
 
-Install dependencies:
-
-```bash
-pip install transformers torch
-```
-
-Run in Python:
+## Example Usage
 
 ```python
 from transformers import pipeline
@@ -24,3 +20,8 @@ generator = pipeline(
 
 print(generator("Artificial intelligence will"))
 ```
+
+## Tech Stack
+- Python
+- Hugging Face Transformers
+- PyTorch
