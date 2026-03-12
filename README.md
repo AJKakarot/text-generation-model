@@ -1,25 +1,26 @@
 # Text Generation Model
 
-GPT-2 text generation using Hugging Face Transformers.
+This is a simple text generation model built using Hugging Face Transformers.
 
-## Setup
-
-```bash
-pip install -r requirements.txt
-```
+🔗 [View on Hugging Face](https://huggingface.co/ajeet04/text-generation-model)
 
 ## Usage
 
-**1. Download & save the model** (run once):
+Install dependencies:
 
 ```bash
-python3 train.py
+pip install transformers torch
 ```
 
-**2. Run the interactive app:**
+Run in Python:
 
-```bash
-python3 app.py
+```python
+from transformers import pipeline
+
+generator = pipeline(
+    "text-generation",
+    model="ajeet04/text-generation-model"
+)
+
+print(generator("Artificial intelligence will"))
 ```
-
-Enter a prompt and the model generates text.
