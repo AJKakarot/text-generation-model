@@ -1,0 +1,10 @@
+# Model files (large, download via train.py)
+model/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
